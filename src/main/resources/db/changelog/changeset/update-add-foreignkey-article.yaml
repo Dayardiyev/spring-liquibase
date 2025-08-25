@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - changeSet:
+      id: update-add-fk-article-author
+      author: admin
+      changes:
+        - addForeignKeyConstraint:
+            baseTableName: article
+            baseColumnNames: author_id
+            constraintName: fk_article_author
+            referencedTableName: author
+            referencedColumnNames: id
+            onDelete: CASCADE
